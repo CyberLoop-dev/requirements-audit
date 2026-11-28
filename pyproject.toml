@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "requirements-audit"
+version = "0.1.0"
+description = "Read-only audit of Python requirements files for duplicates and unpinned dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["packaging>=24.0"]
+license = { file = "LICENSE" }
+[project.scripts]
+requirements-audit = "requirements_audit.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
